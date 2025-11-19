@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @marquis0530
-- 👀 I’m interested in Game Producting
 - 🌱 I’m currently learning Marine Navagation
-- 💞️ I’m looking to collaborate on conbination between Marine Navigation and Programing, also prcticing on communicating in English.
 - 📫 How to reach me a24228566@gmail.com
 
 <!---
