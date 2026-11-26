@@ -43,3 +43,12 @@ I transferred from the Department of Merchant Marine, and I'm interested in comp
 
 ### Contact
 - Email: a24228566@gmail.com
+
+---
+
+## GitHub 統計 / Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=marquis0530&show_icons=true&hide_border=true" alt="marquis0530 的 GitHub 統計" height="165">
+  <img src="https://streak-stats.demolab.com?user=marquis0530&hide_border=true" alt="marquis0530 的連續貢獻紀錄" height="165">
+</p>
